@@ -598,8 +598,8 @@ events = {
         "event_type": "marathon",
         "name": "\u304a\u7e04\u3092\u9802\u6234\uff01\uff1f\u5929\u99ac\u6355\u7269\u5e33",
         "orderedName": "136 \u304a\u7e04\u3092\u9802\u6234\uff01\uff1f\u5929\u99ac\u6355\u7269\u5e33",
-        "nick": "TBA",
-        "orderedNick": "136 TBA",
+        "nick": "tenma",
+        "orderedNick": "136 tenma",
         "start": 1720504800.0,
         "end": 1721044800.0,
         "len": 150
