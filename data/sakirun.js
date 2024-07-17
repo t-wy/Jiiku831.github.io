@@ -603,6 +603,61 @@ events = {
         "start": 1720504800.0,
         "end": 1721044800.0,
         "len": 150
+    },
+    "137": {
+        "event_id": "137",
+        "event_type": "world_bloom",
+        "name": "\u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078",
+        "orderedName": "137 \u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078",
+        "nick": "TBA",
+        "orderedNick": "137 TBA",
+        "start": 1721214000.0,
+        "end": 1722250800.0,
+        "len": 288
+    },
+    "137-1": {
+        "event_id": "137-1",
+        "event_type": "chapter",
+        "name": "\u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (saki)",
+        "orderedName": "137-1 \u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (saki)",
+        "nick": "TBA (saki)",
+        "orderedNick": "137-1 TBA (saki)",
+        "start": 1721214000.0,
+        "end": 1721473200.0,
+        "len": 72
+    },
+    "137-2": {
+        "event_id": "137-2",
+        "event_type": "chapter",
+        "name": "\u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (honami)",
+        "orderedName": "137-2 \u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (honami)",
+        "nick": "TBA (honami)",
+        "orderedNick": "137-2 TBA (honami)",
+        "start": 1721473200.0,
+        "end": 1721732400.0,
+        "len": 72
+    },
+    "137-3": {
+        "event_id": "137-3",
+        "event_type": "chapter",
+        "name": "\u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (shiho)",
+        "orderedName": "137-3 \u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (shiho)",
+        "nick": "TBA (shiho)",
+        "orderedNick": "137-3 TBA (shiho)",
+        "start": 1721732400.0,
+        "end": 1721991600.0,
+        "len": 72
+    },
+    "137-4": {
+        "event_id": "137-4",
+        "event_type": "chapter",
+        "name": "\u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (ichika)",
+        "orderedName": "137-4 \u3042\u306e\u65e5\u898b\u305f\u591c\u7a7a\u306f\u3001\u3044\u3064\u304b\u306e\u672a\u6765\u3078 (ichika)",
+        "nick": "TBA (ichika)",
+        "orderedNick": "137-4 TBA (ichika)",
+        "start": 1721991600.0,
+        "end": 1722250800.0,
+        "len": 72
     }
 };data = [
     [
