@@ -658,6 +658,17 @@ events = {
         "start": 1721991600.0,
         "end": 1722250800.0,
         "len": 72
+    },
+    "138": {
+        "event_id": "138",
+        "event_type": "marathon",
+        "name": "Chase my IDEAL IDOL\uff01",
+        "orderedName": "138 Chase my IDEAL IDOL\uff01",
+        "nick": "TBA",
+        "orderedNick": "138 TBA",
+        "start": 1722405600.0,
+        "end": 1723032000.0,
+        "len": 174
     }
 };data = [
     [
